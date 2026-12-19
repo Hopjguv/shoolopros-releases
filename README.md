@@ -17,3 +17,4 @@ APK Risk Checker — Filero
 Файл не загружался на сервер.
 
 <img width="703" height="442" alt="image" src="https://github.com/user-attachments/assets/15bb1822-ea53-4e64-b336-2566688d1fbd" />
+[И](https://compross.ru/proverka-na-virusy/)

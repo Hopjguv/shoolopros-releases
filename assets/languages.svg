@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="214" viewBox="0 0 520 214" role="img" aria-label="Языки кода: Smali 98.2%, XML 1.6%, YAML 0.2%">
+  <rect x="1" y="1" width="518" height="212" rx="16" fill="#ffffff" stroke="#d0d7de"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="24" y="30" font-size="15" font-weight="700" fill="#24292f">Языки кода</text>
+    <text x="496" y="30" text-anchor="end" font-size="11" fill="#57606a">41 файла · 209,198 Б</text>
+    <g transform="translate(110 118)">
+      <circle r="68" fill="none" stroke="#eaeef2" stroke-width="22"/>
+      <g transform="rotate(-90)">
+        <circle r="68" fill="none" stroke="#2f5ad4" stroke-width="22" stroke-dasharray="419.76 427.26" stroke-dashoffset="0"/>
+        <circle r="68" fill="none" stroke="#e06c2b" stroke-width="22" stroke-dasharray="6.72 427.26" stroke-dashoffset="-419.76"/>
+        <circle r="68" fill="none" stroke="#cb171e" stroke-width="22" stroke-dasharray="0.78 427.26" stroke-dashoffset="-426.47"/>
+      </g>
+      <text y="-2" text-anchor="middle" font-size="12" fill="#57606a">Smali</text>
+      <text y="22" text-anchor="middle" font-size="24" font-weight="800" fill="#24292f">98.2%</text>
+    </g>
+    <g font-size="13" fill="#24292f">
+      <circle cx="222" cy="82" r="6" fill="#2f5ad4"/>
+      <text x="238" y="87" font-weight="600">Smali</text>
+      <text x="496" y="87" text-anchor="end" fill="#57606a">98.2%</text>
+      <circle cx="222" cy="118" r="6" fill="#e06c2b"/>
+      <text x="238" y="123" font-weight="600">XML</text>
+      <text x="496" y="123" text-anchor="end" fill="#57606a">1.6%</text>
+      <circle cx="222" cy="154" r="6" fill="#cb171e"/>
+      <text x="238" y="159" font-weight="600">YAML</text>
+      <text x="496" y="159" text-anchor="end" fill="#57606a">0.2%</text>
+    </g>
+    <text x="222" y="190" font-size="10.5" fill="#6e7781">Исходный код без изображений · source/</text>
+  </g>
+</svg>
